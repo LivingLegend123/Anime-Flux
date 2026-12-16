@@ -1,0 +1,2318 @@
+*{
+       padding: 0;
+       margin: 0;
+       box-sizing: border-box;
+       scroll-behavior: smooth;
+       -webkit-overflow-scrolling: touch;
+       scrollbar-width: thin;
+       scrollbar-color: #f00 #000;
+   }
+
+   *::selection{
+    background-color: rgb(255, 83, 83);
+    color: #fff;
+   }
+
+   html {
+    scroll-behavior: auto !important;
+}
+
+.page-dragging {
+    cursor: grabbing !important;
+    user-select: none !important;
+    -webkit-user-select: none !important;
+}
+
+      body{
+        background-color: #262525;
+      }
+
+      body {
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.anime-container img {
+    -webkit-user-drag: none;
+}
+   
+      .hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        background-image:
+            linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+            url("https://i.postimg.cc/VLBmQDY9/kkk.jpg");
+        background-repeat: no-repeat;
+
+        height: 10rem;
+        background-size: 100%;
+    }
+
+    .logo h1 {
+        color: #000;
+        font-size: 5rem;
+        font-family: calibri;
+        text-shadow:
+            0 0 5px #ff0000,
+            0 0 10px #ff0000,
+            0 0 20px #ff0000,
+            0 0 40px #ff0000,
+            0 0 80px #8b0000,
+            2px 2px 0 #000;
+
+        animation: redNeon 1s infinite alternate;
+    }
+
+    @keyframes redNeon {
+        from {
+            text-shadow:
+                0 0 5px #ff0000,
+                0 0 10px #ff0000,
+                0 0 20px #ff0000,
+                0 0 40px #8b0000,
+                2px 2px 0 #000;
+        }
+
+        to {
+            text-shadow:
+                0 0 10px #ff0000,
+                0 0 20px #ff0000,
+                0 0 40px #ff0000,
+                0 0 80px #ff0000,
+                2px 2px 0 #000;
+        }
+    }
+
+    .logo span{
+      color: #fff;
+    }
+
+  .start {
+    display: flex;
+    justify-content: space-evenly;
+
+    height: 3rem;
+    text-decoration: none;
+
+    border-radius: 10px;
+    background: #9a0404;
+
+    margin: 10px 15px;
+    overflow: hidden;
+
+     top: 0;
+    position: sticky;
+    z-index: 1000;
+}
+
+.start ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 1rem;
+
+    margin: 0;
+    padding: 0;
+}
+
+.start li {
+    list-style: none;
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    transition: background-color 0.2s ease;
+}
+
+.start a {
+    display: block;
+
+    width: 150px;
+    height: 50px;
+
+    color: #f5f1f1;
+    padding-top: 4px;
+    font-weight: bold;
+    font-size: 30px;
+    font-family: Agency FB;
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+.start li:hover {
+    background-color: #1a8fc2;
+}
+
+.start a:hover {
+    color: #000;
+}
+
+.start img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+}
+
+  .hero-text{
+    background-color: #000000;
+
+    margin-top: 30px;
+
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .hero-text p{
+    color: #f5f1f1;
+
+    text-align: center;
+    font-family: Tahoma;
+    font-size: 23px;
+    font-weight: bold;
+
+    padding-bottom: 15px;
+    padding-top: 15px;
+  }
+
+  .date-time{
+    display: flex;
+    justify-content: end;
+
+    margin: 30px 10px;
+  }
+
+  .date-time input{
+    outline: none;
+    border: 1.5px #000 solid;
+    border-radius: 5px;
+
+    width: 230px;
+    height: 50px;
+    background-color: #9a0404;
+
+    color: #fff; 
+    font-size: 17px;
+    font-family: Tahoma;
+    padding: 10px;
+  }
+
+  .hero_title{
+    background-color: #000;
+
+    width: 22%;
+
+    margin-top: 4rem;
+    margin-left: 20px;
+    margin-bottom: 5rem;
+
+    clip-path: polygon(
+        15% 0,       
+        100% 0,    
+        85% 100%,  
+        0 100%  
+     );
+  }
+
+  .hero_title h1{
+    color: #ff1919;
+
+    font-size: 45px;
+    font-style: italic;
+    font-weight: bold;
+    font-family: Arial;
+
+    text-align: center;
+    text-transform: uppercase;
+    
+  }
+
+   .a-z_title{
+    display: flex;
+    align-self: center;
+    justify-self: center;
+
+     background-color: #000;
+     width: 50%;
+
+    margin-top: 6rem;
+    margin-bottom: 5rem;
+  }
+
+   .a-z_title h1{
+    color: #ff1919;
+
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+    font-family: Arial;
+
+    padding-left: 80px;
+  }
+
+    .anime-container{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .anime-card{
+        width: 25%;
+        background-color: rgb(72, 20, 20);
+        margin: 10px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        padding-bottom: 30px;
+        background-size: contain;
+        overflow: hidden;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .anime-card:hover{
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(255, 36, 36, 0.315);
+        outline: 1px #44c7ff solid;
+    }
+
+    .anime-image{
+      width: 100%;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .anime-image img{
+        display: block;
+
+        width: 100%;
+        height: 340px;
+        object-fit: cover;
+
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+        margin-bottom: 35px;
+
+        filter: contrast(1.1) saturate(1.1);
+        image-rendering: auto;
+
+        transition: transform 0.5s ease;
+    }
+
+    .anime-image a{
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .anime-text{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .anime-text a{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 95%;
+        min-height: 75px;
+        box-sizing: border-box;
+        padding: 12px 8px;
+
+        background-color: #1a8fc2;
+        color: #000000;
+
+        text-align: center;
+        text-decoration: none;
+        font-family: Calibri, sans-serif;
+        font-size: 17px;
+        line-height: 1.4;
+
+        overflow-wrap: anywhere;
+        border-radius: 10px;
+        transition: background-color 0.3s ease;
+    }
+
+    .anime-text a:hover{
+        background-color: #44c7ff;
+    }
+
+    .anime-container {
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    scroll-behavior: auto;
+}
+
+.anime-container.dragging {
+    cursor: grabbing;
+}
+
+.anime-container img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+.hero {
+    width: 100%;
+    height: clamp(8rem, 18vw, 14rem);
+    background-size: cover;
+    background-position: center;
+}
+
+.logo h1 {
+    font-size: clamp(2.3rem, 7vw, 5rem);
+    text-align: center;
+}
+
+
+ @media screen and (max-width: 900px) {
+
+    .start {
+        justify-content: space-between;
+        padding: 0 8px;
+    }
+
+    .start ul {
+        flex: 1;
+        justify-content: space-evenly;
+        gap: 0;
+    }
+
+    .start a {
+        width: auto;
+        padding: 4px 5px;
+        font-size: clamp(16px, 2.5vw, 23px);
+        white-space: nowrap;
+    }
+
+    .start img {
+        width: 40px;
+        height: 40px;
+        flex-shrink: 0;
+    }
+
+}
+
+.start ul {
+    flex: 1;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+    height: 100%;
+    gap: 0;
+}
+
+.start li {
+    flex: 1;
+    height: 100%;
+    text-align: center;
+}
+
+.start a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+
+    padding: 0;
+    white-space: nowrap;
+}
+
+@media screen and (max-width: 500px) {
+
+    .start {
+        padding: 0 4px;
+    }
+
+    .start a {
+        font-size: clamp(12px, 3.2vw, 16px);
+        padding: 4px 2px;
+    }
+
+    .start img {
+        width: 30px;
+        height: 30px;
+    }
+
+}
+
+@media screen and (max-width: 350px) {
+
+    .start a {
+        font-size: 11px;
+        padding: 4px 1px;
+    }
+
+    .start img {
+        width: 25px;
+        height: 25px;
+    }
+
+}
+
+@media screen and (max-width: 900px) {
+
+    .start {
+        height: 3rem !important;
+        min-height: 3rem;
+        align-items: center;
+        padding: 0 4px;
+    }
+
+    .start ul {
+        height: 100%;
+        align-items: center;
+    }
+
+    .start a {
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0 5px;
+    }
+
+    .start img {
+        width: 35px;
+        height: 35px;
+    }
+
+}
+
+.hero-text {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 5px 12px;
+}
+
+.hero-text p {
+    font-size: clamp(14px, 2.2vw, 23px);
+    line-height: 1.5;
+}
+
+.date-time {
+    width: auto;
+    margin: 25px 10px;
+}
+
+.date-time input {
+    width: min(230px, 100%);
+    max-width: 100%;
+    height: 50px;
+    font-size: 16px;
+}
+
+.hero_title {
+    width: clamp(180px, 22%, 350px);
+    max-width: calc(100% - 20px);
+    margin-left: 10px;
+}
+
+.hero_title h1 {
+    font-size: clamp(25px, 4vw, 45px);
+    padding: 5px;
+}
+
+.a-z_title {
+    width: min(50%, 600px);
+    max-width: calc(100% - 20px);
+}
+
+.a-z_title h1 {
+    font-size: clamp(20px, 3vw, 30px);
+    padding-left: 20px;
+}
+
+.anime-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: stretch;
+    width: 100%;
+    padding: 0 5px;
+    gap: 0;
+}
+
+.anime-card {
+    width: auto;
+    flex: 1 1 calc(25% - 20px);
+    min-width: 0;
+    margin: 10px;
+    padding-bottom: 20px;
+}
+
+.anime-image {
+    width: 100%;
+}
+
+.anime-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.anime-text {
+    width: 100%;
+    padding: 0 5px;
+}
+
+.anime-text a {
+    width: 100%;
+    min-height: 65px;
+    padding: 10px 5px;
+    font-size: clamp(13px, 1.3vw, 17px);
+    overflow-wrap: anywhere;
+}
+
+.footer p {
+    overflow-wrap: anywhere;
+}
+
+@media screen and (max-width: 900px) {
+
+    .anime-card {
+        flex: 1 1 calc(50% - 20px);
+    }
+
+    .hero {
+        height: 9rem;
+    }
+
+    .start a {
+        font-size: 21px;
+    }
+
+    .hero_title {
+        width: 30%;
+    }
+
+    .a-z_title {
+        width: 65%;
+    }
+
+}
+
+
+@media screen and (max-width: 600px) {
+
+    .hero {
+        height: 8rem;
+        background-position: center;
+    }
+
+    .logo h1 {
+        font-size: clamp(2rem, 9vw, 3rem);
+    }
+
+    .start {
+        margin: 8px 5px;
+        padding: 0 3px;
+        border-radius: 7px;
+    }
+
+    .start img {
+        width: 27px;
+        height: 27px;
+    }
+
+    .start ul {
+        gap: 1px;
+    }
+
+    .start a {
+        font-size: clamp(13px, 3.5vw, 18px);
+        min-height: 42px;
+        padding: 4px 1px;
+    }
+
+    .hero-text {
+        margin-top: 20px;
+        padding: 5px 8px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+        padding-top: 8px;
+        padding-bottom: 8px;
+    }
+
+    .date-time {
+        margin: 20px 10px;
+    }
+
+    .date-time input {
+        width: 190px;
+        height: 43px;
+        font-size: 14px;
+    }
+
+    .hero_title {
+        width: 55%;
+        margin-top: 3rem;
+        margin-bottom: 3rem;
+    }
+
+    .hero_title h1 {
+        font-size: 27px;
+    }
+
+    .a-z_title {
+        width: 85%;
+        margin-top: 4rem;
+        margin-bottom: 3rem;
+    }
+
+    .a-z_title h1 {
+        font-size: 22px;
+        padding-left: 15px;
+    }
+
+    .anime-container {
+        padding: 0 3px;
+    }
+
+    .anime-card {
+        flex: 1 1 calc(50% - 12px);
+        margin: 6px;
+        margin-bottom: 15px;
+        padding-bottom: 12px;
+        border-radius: 7px;
+    }
+
+    .anime-image img {
+        aspect-ratio: 3 / 4;
+        margin-bottom: 12px;
+    }
+
+    .anime-text {
+        padding: 0 4px;
+    }
+
+    .anime-text a {
+        font-size: 14px;
+        min-height: 65px;
+        padding: 8px 4px;
+        border-radius: 7px;
+    }
+
+}
+
+@media screen and (max-width: 360px) {
+
+    .start img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .start a {
+        font-size: 12px;
+    }
+
+    .anime-card {
+        flex: 1 1 calc(50% - 10px);
+        margin: 5px;
+    }
+
+    .anime-text a {
+        font-size: 12px;
+    }
+
+    .hero-text p {
+        font-size: 13px;
+    }
+
+}
+
+    /* Naruto Page Style Css */
+
+    .heading_naruto{
+      margin-top: 100px;
+    }
+
+    .heading_naruto h1{
+       color: #ffffff;
+
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_naruto img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_naruto .space{
+      margin-top: 25px;
+    }
+
+    .heading_naruto p{
+      color: #fff;
+      
+      margin-left: 30px;
+
+      line-height: 25px;
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan {
+    background-color: #000;
+    width: 55%;
+    min-height: 11rem;
+
+    margin-top: 20px;
+    margin-left: 20px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    overflow: hidden;
+  }
+
+    .japan p {
+        color: #fff;
+        font-family: Calibri, sans-serif;
+        font-size: 25px;
+        text-align: center;
+
+        margin: 0 0 20px;
+    }
+
+    .japan a {
+        display: block;
+
+        color: #000;
+        background-color: #ffdd00;
+
+        width: 310px;
+        max-width: 100%;
+
+        padding: 10px;
+
+        border-radius: 10px;
+        border: 3px solid #8b0000;
+
+        text-align: center;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: Arial, sans-serif;
+    }
+
+    .japan a:hover {
+        background-color: #ffe74f;
+        border-color: #f02c2c;
+    }
+     
+    .ad-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin-top: 20px;
+    }
+
+    .ad-btn a {
+        position: relative;
+        display: inline-block;
+        padding: 3px;
+        border-radius: 17px;
+        overflow: hidden;
+    }
+
+    .ad-btn a::before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 400%;
+        top: -150%;
+        left: -50%;
+
+        background: conic-gradient(
+            transparent,
+            transparent,
+            #ff0000,
+            #ffffff,
+            #ff0000,
+            transparent 25%
+        );
+
+        animation: glowing-line 3s linear infinite;
+    }
+
+    .ad-btn img {
+        position: relative;
+        z-index: 1;
+
+        display: block;
+        width: 33rem;
+        height: 7rem;
+        object-fit: cover;
+
+        border-radius: 14px;
+        transition: transform 0.3s ease;
+    }
+
+    @keyframes glowing-line {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+     .ad-btn a{
+        color: #fff;
+        text-decoration: none;
+     }
+
+    .ad-btn2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .ad-btn2 a {
+        position: relative;
+        display: inline-block;
+        padding: 3px;
+        border-radius: 17px;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+
+    .ad-btn2 a::before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 400%;
+        top: -150%;
+        left: -50%;
+
+        background: conic-gradient(
+            transparent,
+            transparent,
+            #00ffff,
+            #ffffff,
+            #00ffff,
+            transparent 25%
+        );
+
+        animation: glowing-line 3s linear infinite;
+    }
+
+    .ad-btn2 img {
+        position: relative;
+        z-index: 1;
+
+        display: block;
+        width: 33rem;
+        height: 7rem;
+        object-fit: cover;
+
+        border-radius: 14px;
+        transition: transform 0.3s ease;
+    }
+
+    @keyframes glowing-line {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    .ad-btn2 a{
+       color: #fff;
+       text-decoration: none;
+     }
+
+     .ad-btn3 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .ad-btn3 a {
+        position: relative;
+        display: inline-block;
+        padding: 3px;
+        border-radius: 17px;
+        overflow: hidden;
+        margin-bottom: 10px;
+    }
+
+    .ad-btn3 a::before {
+        content: "";
+        position: absolute;
+        width: 200%;
+        height: 400%;
+        top: -150%;
+        left: -50%;
+
+        background: conic-gradient(
+            transparent,
+            transparent,
+            #ff0000,
+            #ffffff,
+            #ff0000,
+            transparent 25%
+        );
+
+        animation: glowing-line 3s linear infinite;
+    }
+
+    .ad-btn3 img {
+        position: relative;
+        z-index: 1;
+
+        display: block;
+        width: 33rem;
+        height: 7rem;
+        object-fit: cover;
+
+        border-radius: 14px;
+        transition: transform 0.3s ease;
+    }
+
+    @keyframes glowing-line {
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+     .ad-btn3 a{
+      color: #fff;
+      text-decoration: none;
+     }
+
+    /* Key Features For All The Anime Pages */
+
+     .file_info_cont{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+     }
+
+    .file_info{
+      width: 60rem;
+      margin-top: 70px;
+
+      border-radius: 10px;
+      border: 2px #710303 solid;
+    }
+
+    .file_info h1{
+      color: #fff;
+
+      font-family: Verdana;
+      font-weight: bold;
+      text-decoration: underline;
+
+      margin-left: 20px;
+      margin-top: 10px;
+    }
+
+    .file_info ul{
+      list-style-type: none;
+
+      margin-left: 25px;
+      margin-top: 30px;
+      margin-bottom: 10px;
+    }
+
+    .file_info li{
+      color: #fff;
+
+      font-size: 25px;
+      font-family: Arial;
+      font-weight: 500;
+      line-height: 50px;
+    }
+
+    .trail_cont{
+       display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .trail{
+       margin-top: 50px;
+       margin-bottom: 50px;
+    }
+
+    .trail h2{
+      color: #fff;
+      margin-bottom: 20px;
+
+      font-size: 30px;
+      font-family: Tahoma;
+    }
+
+    .trail iframe{
+      width: 47rem;
+      height: 27rem;
+    }
+
+    .download{
+      margin-left: 35px;
+      margin-bottom: 50px;
+    }
+
+
+    .download h1{
+      color: #e62c28;
+      background-color: #000;
+
+      width: 20%;
+      font-family: Agency FB;
+      font-size: 40px;
+      text-align: center;
+    }
+
+    .download .notice{
+      background-color: #f5f1f1;
+      width: 65%;
+      margin-top: 15px;
+    }
+
+    .download .notice p{
+        color: #000;
+
+        line-height: 23px;
+        font-size: 18px;
+        font-weight: 500;
+        font-family: calibri;
+    }
+
+      .download .notice span{
+        background-color: #ff6524;
+        border: 2px #000 solid;
+
+        font-weight: bold;
+        padding-left: 5px;
+        padding-right: 5px;
+      }
+
+      .thumbnail{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        margin: 20px;
+
+      }
+
+      .thumbnail img{
+         width: 50rem;
+         height: 50rem;
+
+         border: #fff 3px solid;
+      }
+
+      .ep_title h1{
+        color: #fff;
+        
+        margin-left: 2rem;
+        font-size: 30px;
+        font-family: Tahoma;
+      }
+
+      .ep_title h2{
+        color: #fff;
+        line-height: 50px;
+        
+        margin-left: 2rem;
+        font-size: 15px;
+        font-family: Tahoma;
+      }
+
+      .ep-cont{
+        display: flex;
+        justify-content: start;
+        padding-left: 40px;
+        margin-bottom: 50px;
+        gap: 3.5rem;
+      }
+
+      .ep a{
+        display: block;
+
+        color: #000;
+        background-color: #1a8fc2;
+        
+        width: 125px;
+        margin-top: 30px;
+        padding: 10px;
+
+        text-align: center;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: Arial; 
+        
+        border-radius: 5px;
+        transition: background-color 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .ep a:hover {
+        background-color: #44c7ff;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+      }  
+
+      .ep_notice p{
+          color: #ffffffff;
+
+          text-align: center;
+          font-size: 15px;
+          font-weight: 600;
+          font-family: Arial; 
+      }
+
+      .page{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 1rem;
+
+        margin-top: 80px;
+        margin-bottom: 95px;
+      }
+
+      .page a{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        
+        color: #fff;
+        width: 51px;
+        height: 2.7rem;
+        border:  1.5px #8b0000 solid;
+        
+        text-align: center;
+        text-decoration: none;
+        font-size: 10px;
+        font-family: Arial; 
+
+        overflow: hidden;
+      }
+
+      .page p{
+        color: #fff;
+      }
+
+      .a1{
+        background-color: #e62c28;
+      }
+
+      .page a:hover{
+        background-color: #e62c28;
+        transition: .2s ease-in-out;
+      }
+
+      .related_title{
+        color: #fff;
+        margin-left: 2rem;
+        margin-bottom: 50px;
+        font-size: 15px;
+        font-family: Calibri;
+        font-style: italic;
+      }
+
+    .related_cont {
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 15px;
+
+        -webkit-overflow-scrolling: touch;
+        scrollbar-color: #b1b0b0 #262525;
+
+        margin-top: 30px;
+        margin-bottom: 70px;
+        padding: 15px 10px;
+
+        box-sizing: border-box;
+
+        scrollbar-width: thin; 
+        -ms-overflow-style: none;
+
+    }
+
+    .related_cont {
+    overflow-x: auto;
+    overflow-y: hidden;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    scroll-behavior: auto;
+}
+
+.related_cont.dragging {
+    cursor: grabbing;
+}
+
+.related_cont img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+    .related {
+        flex: 0 0 14rem;
+        min-width: 0;
+
+        background-color: rgb(72, 20, 20);
+        margin: 15px 0;
+        border-radius: 10px;
+        overflow: hidden;
+
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .related:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 22px rgba(255, 36, 36, 0.374);
+        outline: 1px #44c7ff solid;
+    }
+
+    .related_img {
+        width: 100%;
+        overflow: hidden;
+
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+
+    .related_img a {
+        display: block;
+        text-decoration: none;
+        color: #fff;
+    }
+
+    .related_img img {
+        display: block;
+        width: 100%;
+        height: 230px;
+        object-fit: cover;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+
+        filter: contrast(1.1) saturate(1.1);
+        image-rendering: auto;
+
+        transition: transform 0.5s ease;
+    }
+
+    .related_text {
+        padding: 10px;
+    }
+
+    .related_text a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        min-height: 75px;
+        box-sizing: border-box;
+        padding: 12px 8px;
+
+        background-color: #1a8fc2;
+        color: #000000;
+
+        text-align: center;
+        text-decoration: none;
+        font-family: Calibri, sans-serif;
+        font-size: 17px;
+        line-height: 1.4;
+
+        overflow-wrap: anywhere;
+        border-radius: 10px;
+
+        transition: background-color 0.3s ease;
+    }
+
+    .related_text a:hover {
+        background-color: #44c7ff;
+    }
+
+
+
+/* SMALL SCREENS */
+@media (max-width: 600px) {
+    .related_cont {
+        gap: 12px;
+        padding: 10px 8px;
+        margin-bottom: 40px;
+    }
+
+    .related {
+        flex-basis: 12rem;
+    }
+
+    .related_img img {
+        height: 190px;
+    }
+
+    .related_text a {
+        font-size: 16px;
+        min-height: 65px;
+    }
+}
+ 
+
+
+      /* Dragon Ball Super Style Css  */
+
+      .heading_dbs{
+        margin-top: 100px;
+      }
+
+    .heading_dbs h1{
+       color: #ffffff;
+
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_dbs img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_dbs .space{
+      margin-top: 25px;
+    }
+
+    .heading_dbs p{
+      margin-left: 30px;
+
+      line-height: 25px;
+      color: #fff;
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan_dbs {
+    background-color: #000;
+    width: 55%;
+    min-height: 11rem;
+
+    margin-top: 20px;
+    margin-left: 20px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+    .japan_dbs p {
+        color: #fff;
+        font-family: Calibri, sans-serif;
+        font-size: 25px;
+        text-align: center;
+
+        margin: 0 0 20px;
+    }
+
+    .japan_dbs a {
+        display: block;
+
+        color: #000;
+        background-color: #ffdd00;
+
+        width: 310px;
+        max-width: 100%;
+
+        padding: 10px;
+
+        border-radius: 10px;
+        border: 3px solid #8b0000;
+
+        text-align: center;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: Arial, sans-serif;
+    }
+
+    .japan_dbs a:hover {
+        background-color: #ffe74f;
+        border-color: #f02c2c;
+    }
+
+      /* Jujutsu Kaisen Page Code */
+
+      
+      .heading_jjk{
+         margin-top: 100px;
+      }
+
+    .heading_jjk h1{
+       color: #ffffff;
+
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_jjk img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_jjk .space{
+      margin-top: 25px;
+    }
+
+    .heading_jjk p{
+      color: #fff;
+
+      margin-left: 30px;
+
+      line-height: 25px;
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan_jjk {
+        background-color: #000;
+        width: 55%;
+        min-height: 11rem;
+
+        margin-top: 20px;
+        margin-left: 20px;
+
+        padding: 20px;
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        overflow: hidden;
+  }
+
+      .japan_jjk p {
+          color: #fff;
+          font-family: Calibri, sans-serif;
+          font-size: 25px;
+          text-align: center;
+
+          margin: 0 0 20px;
+      }
+
+      .japan_jjk a {
+          display: block;
+
+          color: #000;
+          background-color: #ffdd00;
+
+          width: 310px;
+          max-width: 100%;
+
+          padding: 10px;
+
+          border-radius: 10px;
+          border: 3px solid #8b0000;
+
+          text-align: center;
+          text-decoration: none;
+          font-size: 15px;
+          font-weight: 600;
+          font-family: Arial, sans-serif;
+      }
+
+      .japan_jjk a:hover {
+          background-color: #ffe74f;
+          border-color: #f02c2c;
+      }
+
+      .jjk_s2-s3{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 15px;
+        gap: 20px;
+      }
+
+    .jjk_s2{
+      width: 20%;
+
+      background-color: #0f0f0f;
+      background-size: contain;
+      
+      margin-top: 30px;
+
+      overflow: hidden;
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .jjk_s2:hover{
+      transform: translateY(-5px);
+        box-shadow: 0 15px 25px rgba(25, 24, 24, 0.587);
+        outline: 1px #44c7ff solid;
+    }
+
+    .jjk_img{
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      overflow: hidden;
+    }
+
+    .jjk_img img{
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+
+      border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+
+      transition: transform 0.5s ease;
+    }
+
+    .jjk_img a{
+       text-decoration: none;
+       color: #fff;  
+    } 
+
+    .jjk_text{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .jjk_text a{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+      color: #000000;
+      background-color: #1a8fc2;
+
+      width: 95%;
+      max-width: 100%;
+      height: 80px;
+      
+      margin-top: 15px;
+      margin-bottom: 10px;
+
+      text-align: center;
+      text-decoration: none;
+      font-family: calibri;
+      font-size: 19px;
+
+      border-radius: 10px;
+      overflow: hidden;
+      transition: background-color 0.5s ease;
+    }
+
+    .jjk_text a:hover{
+      background-color: #44c7ff;
+    }
+
+      .heading_demonslayermov{
+         margin-top: 100px;
+      }
+
+    .heading_demonslayermov h1{
+       color: #ffffff;
+
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_demonslayermov img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_demonslayermov .space{
+      margin-top: 25px;
+    }
+
+    .heading_demonslayermov p{
+      color: #fff;
+
+      margin-left: 30px;
+
+      line-height: 25px;
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan_demonslayermov {
+    background-color: #000;
+    width: 55%;
+    min-height: 11rem;
+
+    margin-top: 20px;
+    margin-left: 20px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.japan_demonslayermov p {
+    color: #fff;
+    font-family: Calibri, sans-serif;
+    font-size: 25px;
+    text-align: center;
+
+    margin: 0 0 20px;
+}
+
+.japan_demonslayermov a {
+    display: block;
+
+    color: #000;
+    background-color: #ffdd00;
+
+    width: 310px;
+    max-width: 100%;
+
+    padding: 10px;
+
+    border-radius: 10px;
+    border: 3px solid #8b0000;
+
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: Arial, sans-serif;
+}
+
+.japan_demonslayermov a:hover {
+    background-color: #ffe74f;
+    border-color: #f02c2c;
+}
+
+    .mov_link{
+      margin-bottom: 30px;
+    }
+
+       .mov_link a{
+        display: block;
+
+        color: #000;
+        background-color: #1a8fc2;
+
+        width: 25rem;
+
+        margin-left: 3.5rem;
+        margin-top: 30px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+
+        text-align: center;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        font-family: Arial;
+
+        border-radius: 5px;
+        transition:background-color 0.3s ease;
+      }
+
+
+      .mov_link a:hover{
+        background-color: #44c7ff;
+      }
+
+    .heading_solo_lev{
+      margin-top: 100px;
+    }
+
+    .heading_solo_lev h1{
+       color: #ffffff;
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_solo_lev img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_solo_lev .space{
+      margin-top: 25px;
+    }
+
+    .heading_solo_lev p{
+      color: #fff;
+
+      margin-left: 30px;
+      line-height: 25px;
+
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan_solo_lev {
+    background-color: #000;
+    width: 55%;
+    min-height: 11rem;
+
+    margin-top: 20px;
+    margin-left: 20px;
+
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+.japan_solo_lev p {
+    color: #fff;
+    font-family: Calibri, sans-serif;
+    font-size: 25px;
+    text-align: center;
+
+    margin: 0 0 20px;
+}
+
+.japan_solo_lev a {
+    display: block;
+
+    color: #000;
+    background-color: #ffdd00;
+
+    width: 310px;
+    max-width: 100%;
+
+    padding: 10px;
+
+    border-radius: 10px;
+    border: 3px solid #8b0000;
+
+    text-align: center;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: Arial, sans-serif;
+}
+
+.japan_solo_lev a:hover {
+    background-color: #ffe74f;
+    border-color: #f02c2c;
+}
+
+      .solo_lev_s1-s2{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+
+        margin-top: 15px;
+      }
+
+    .solo_lev_s2{
+      background-color: #0f0f0f;
+      background-size: contain;
+
+      width: 20%;
+      margin-top: 30px;
+
+       border-top-left-radius: 10px;
+      border-top-right-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .solo_lev_s2:hover{
+      transform: translateY(-5px);
+      box-shadow: 0 15px 25px rgba(25, 24, 24, 0.587);
+      outline: 1px #44c7ff solid;
+    }
+
+    .solo_lev_img{
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .solo_lev_img img{
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+
+      border-radius: 10px;
+      margin-bottom: 15px;
+
+      transition: transform 0.5s ease;
+    }
+
+    .solo_lev_img a{
+       text-decoration: none;
+       color: #fff;  
+    } 
+
+   .solo_lev_text{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .solo_lev_text a{
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      
+      color: #000000;
+      background-color: #1a8fc2;
+
+      width: 95%;
+      max-width: 100%;
+      height: 80px;
+      
+      margin-top: 15px;
+      margin-bottom: 10px;
+
+      text-align: center;
+      text-decoration: none;
+      font-family: calibri;
+      font-size: 19px;
+
+      border-radius: 10px;
+      overflow: hidden;
+      transition: background-color 0.5s ease;
+    }
+
+    .solo_lev_text a:hover{
+      background-color: #44c7ff;
+    }
+
+
+    /* Black Clover Style Page */
+
+     .heading_black_clover{
+        margin-top: 100px;
+      }
+
+    .heading_black_clover h1{
+       color: #ffffff;
+
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_black_clover img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_black_clover .space{
+      margin-top: 25px;
+    }
+
+    .heading_black_clover p{
+      margin-left: 30px;
+
+      line-height: 25px;
+      color: #fff;
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan_black_clover{
+      background-color: #000;
+ 
+      width: 55%;
+      height: 8rem;
+
+      margin-top: 20px;
+      margin-left: 20px;
+     
+      overflow: hidden;
+    }
+
+    .japan_black_clover p{
+      color: #fff;
+
+      text-align: center;
+      font-family: calibri;
+      font-size: 25px;
+
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+
+    .japan_black_clover a{
+      display: block;
+
+      color: #000;
+      background-color: #ffdd00;
+
+      
+      width: 310px;
+
+      margin-left: 11rem;
+      padding: 10px;
+
+      border: 3px #8b0000 solid;
+      border-radius: 10px;
+      
+      text-align: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: Arial;
+    }
+
+    .japan_black_clover a:hover{
+        background-color: #ffe74f;
+        border: 3px #f02c2c solid;
+    }
+
+
+    /* My Hero Academia: Two Heroes Style Page */
+
+    .heading_heroacad_mov{
+         margin-top: 100px;
+      }
+
+    .heading_heroacad_mov h1{
+       color: #ffffff;
+
+       font-family: Arial;
+       font-weight: bold;
+       font-size: 47px;
+
+       margin-bottom: 30px;
+       margin-left: 30px;
+    }
+
+    .heading_heroacad_mov img{
+      width: 55%;
+      margin-left: 30px;
+      filter: contrast(1.1) saturate(1.1);
+      image-rendering: auto;
+    }
+
+    .heading_heroacad_mov .space{
+      margin-top: 25px;
+    }
+
+    .heading_heroacad_mov p{
+      color: #fff;
+
+      margin-left: 30px;
+
+      line-height: 25px;
+      font-family: Tahoma;
+      font-weight: 500;
+      font-size: 15px;
+    }
+
+    .japan_heroacad_mov{
+      background-color: #000;
+
+      width: 55%;
+      height: 11rem;
+
+      margin-top: 20px;
+      margin-left: 20px;
+     
+      overflow: hidden;
+    }
+
+    .japan_heroacad_mov p{
+      color: #fff;
+
+      font-family: calibri;
+      font-size: 25px;
+      text-align: center;
+
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+
+    .japan_heroacad_mov a{
+      display: block;
+
+      color: #000;
+      background-color: #ffdd00;
+      
+      width: 310px;
+
+      margin-left: 11rem;
+      padding-top: 10px;
+      padding-bottom: 10px;
+
+      border-radius: 10px;
+      border: 3px #8b0000 solid;
+
+      text-align: center;
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 600;
+      font-family: Arial;
+    }
+
+    .japan_heroacad_mov a:hover{
+        background-color: #ffe74f;
+        border: 3px #f02c2c solid;
+    }
+
+    .text-box-container{
+  display: flex;
+  justify-content: center;
+
+  margin-top: 50px;
+ }
+
+ .text-box{
+  background-color: #a02f2f;
+  border-radius: 5px;
+  overflow: hidden;
+  
+  width: 1220px;
+  height: 550px;
+
+  padding: 25px;
+ }
+
+ .text-box h2{
+  color: #fff;
+
+  font-family: Arial;
+  font-weight: 500;
+  padding-bottom: 10px;
+ }
+
+ .text-box p{
+  color: #fff;
+  line-height: 20px;
+  font-family: calibri;
+ }
+
+ .text-box img{
+  width: 50px;
+  height: 60px;
+  object-fit: cover;
+
+  margin-top: 15px;
+ }
+
+ .email{
+  display: flex;
+  gap: 15px;
+ }
+
+ .text-box input{
+   outline: none;
+   border: none;
+
+   width: 400px;
+   height: 50px;
+   padding: 16px 20px;
+   margin-top: 20px;
+
+   background-color: #2d2d2d;
+   color: #fff;
+   font-family: calibri;
+   font-size: 17px;
+ }
+
+ .text-box textarea{
+  outline: none;
+  border: none;
+
+  padding: 16px 10px;
+  margin-top: 20px;
+
+  width: 1167px;
+  height: 250px;
+  background-color: #2d2d2d;
+
+  color: #fff;
+  font-family: calibri;
+  font-size: 17px;
+ }
+
+ .text-box button{
+  display: block;
+  border: none;
+  background-color: #000;
+  border-radius: 5px;
+  
+  width: 95px;
+  height: 50px;
+  margin-top: 20px;
+  padding-bottom: 10px;
+
+  color: #fff;
+  font-family: calibri;
+  font-size: 15px;
+  overflow: hidden;
+ }
+
+ .form-btn{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+ }
+
+ .text-box .form-btn img{
+  width: 30px;
+  height: 25.5px;
+  object-fit: cover;
+
+  padding-top: 10px;
+  margin: 0;
+ }
+
+ .text-box button:hover{
+  background-color: #171717;
+ }
+
+.text-box {
+  box-sizing: border-box;
+  max-width: calc(100% - 30px);
+  height: auto;
+  min-height: 550px;
+}
+
+.text-box input {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.text-box textarea {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  resize: none;
+}
+
+.text-box button {
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .text-box {
+    padding: 18px;
+    min-height: auto;
+  }
+
+  .text-box h2 {
+    font-size: 23px;
+  }
+
+  .text-box p {
+    font-size: 15px;
+  }
+
+  .text-box img {
+    width: 50px;
+    height: 60px;
+  }
+
+  .text-box input {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .text-box textarea {
+    height: 200px;
+    font-size: 15px;
+  }
+}
+
+
+.footer {
+    background-color: #000;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 3px solid #e62c28;
+    font-family: Arial, sans-serif;
+}
+
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}
+
