@@ -1863,7 +1863,7 @@ img {
     .solo_lev_s2:hover{
       transform: translateY(-5px);
       box-shadow: 0 15px 25px rgba(25, 24, 24, 0.587);
-      outline: 1px #ff5744 solid;
+      outline: 1px #ff4444 solid;
     }
 
     .solo_lev_img{
