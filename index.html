@@ -35,6 +35,17 @@
   <input type="text" id="dateTime" name="date-time" readonly>
     </div>
 
+    <section class="search">
+      <form id="searchForm">
+        <div class="search-bar">
+          <input type="search" name="search" id="search" placeholder="Search Here...">
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <div id="search-results"></div>
+    </section>
+
     <div class="hero_title">
         <h1>For You</h1>
     </div>
@@ -337,6 +348,9 @@ updateDateTime();
 setInterval(updateDateTime, 1000);
 
 </script>
+
+<script src="anime-data.js"></script>
+<script src="search.js"></script>
 
 </body>
 </html>

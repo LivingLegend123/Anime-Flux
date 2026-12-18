@@ -27,7 +27,18 @@
 
    <div class="date-time">
   <input type="text" id="dateTime" name="date-time" readonly>
-    </div>
+    </div>  
+    
+    <section class="search">
+      <form id="searchForm">
+        <div class="search-bar">
+          <input type="search" name="search" id="search" placeholder="Search Here...">
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <div id="search-results"></div>
+    </section>
 
     <div class="a-z_title">
         <h1>Anime Movies / Series From A-Z</h1>
@@ -400,5 +411,8 @@ document.addEventListener('click', e => {
 }, true);
 </script>
 
-   </body>
-   </html>
+   
+<script src="anime-data.js"></script>
+<script src="search.js"></script>
+</body>
+  </html>

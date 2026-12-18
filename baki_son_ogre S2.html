@@ -27,7 +27,16 @@
 
     <div class="date-time">
   <input type="text" id="dateTime" name="date-time" readonly>
-    </div>
+    </div>    <section class="search">
+      <form id="searchForm">
+        <div class="search-bar">
+          <input type="search" name="search" id="search" placeholder="Search Here...">
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <div id="search-results"></div>
+    </section>
 
     <div class="heading_solo_lev">
         <h1>Hanma Baki: Son Of Ogre S2 Ep 1-27 </h1>
@@ -329,5 +338,8 @@ setInterval(updateDateTime, 1000);
 
 </script>
 
+
+<script src="anime-data.js"></script>
+<script src="search.js"></script>
 </body>
 </html>
