@@ -48,6 +48,10 @@ const animeDatabase = [
 
     ["My Hero Academia S1-S8 (Complete) [Sub/Dub]", "my-hero-academia.html"],
     ["My Hero Academia: Two Heroes (2018) [Sub/Dub]", "hero_academia_mov.html"],
+    ["My Hero Academia: Heroes Rising [Sub/Dub]", null],
+    ["My Hero Academia: World Heroes Mission [Sub/Dub]", null],
+    ["My Hero Academia: You're Next [Sub/Dub]", null],
+    ["My Hero Academia: Vigilantes S1-S2 [Sub/Dub]", null],
 
 
     ["Hunter × Hunter Ep 1-148 [Sub/Dub]", "hunterxhunter.html"],
