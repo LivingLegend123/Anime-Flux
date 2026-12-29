@@ -13,7 +13,7 @@ const animeDatabase = [
     ["Boruto: Naruto The Movie [Sub/Dub]", null],
 
 
-    ["Dragon Ball: Beerus Ep 1-10 [Sub/Dub]", null],
+    ["Dragon Ball Super: Beerus Ep 1-12 [Sub/Dub]", "dragon-ball-beerus.html"],
     ["Dragon Ball Super Ep 1-131 [Sub/Dub]", "dragonball.html"],
     ["Dragon Ball Super: Broly Movie [Sub/Dub]", null],
     ["Dragon Ball Z Ep 1-291 [Sub/Dub]", null],
